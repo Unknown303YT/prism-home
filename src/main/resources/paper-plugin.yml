@@ -1,0 +1,13 @@
+name: PrismHome
+version: '${version}'
+
+main: com.riverstone.unknown303.prism_home.PrismHome
+bootstrapper: com.riverstone.unknown303.prism_home.PrismHomeBootstrap
+api-version: '1.21.11'
+
+author: Unknown_303
+
+permissions:
+  prism.developer:
+    description: "Developer for PrismSMP"
+    default: false
